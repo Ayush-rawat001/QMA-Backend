@@ -7,13 +7,39 @@ using QuantityMeasurementAppBusinessLayer.Service;
 using QuantityMeasurementAppRepositoryLayer.Data;
 using QuantityMeasurementAppRepositoryLayer.Database;
 using QuantityMeasurementAppRepositoryLayer.Interface;
-
+using Microsoft.OpenApi.Models;
 var builder = WebApplication.CreateBuilder(args);
 
 // DB - PostgreSQL
 builder.Services.AddDbContext<UserDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
+builder.Services.AddSwaggerGen(options =>
+    {
+        options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+        {
+            Name = "Authorization",
+            Type = SecuritySchemeType.Http,
+            Scheme = "bearer",
+            BearerFormat = "JWT",
+            In = ParameterLocation.Header,
+            Description = "Enter 'Bearer' followed by space and token\nExample: Bearer eyJhbGciOiJIUzI1NiIs..."
+        });
+        options.AddSecurityRequirement(new OpenApiSecurityRequirement
+        {
+            {
+                new OpenApiSecurityScheme
+                {
+                    Reference = new OpenApiReference
+                    {
+                        Type = ReferenceType.SecurityScheme,
+                        Id = "Bearer"
+                    }
+                },
+                new string[] {}
+            }
+        });
+    });
 // Services
 builder.Services.AddScoped<IQuantityMeasurementRepository, QuantityMeasurementRepository>();
 builder.Services.AddScoped<IQuantityMeasurementService, QuantityMeasurementService>();
