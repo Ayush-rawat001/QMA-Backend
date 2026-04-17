@@ -1,0 +1,13 @@
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\bin\Debug\net8.0\QuantityMeasurementAppModelLayer.deps.json
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\bin\Debug\net8.0\QuantityMeasurementAppModelLayer.dll
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\bin\Debug\net8.0\QuantityMeasurementAppModelLayer.pdb
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.AssemblyInfoInputs.cache
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.AssemblyInfo.cs
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.csproj.CoreCompileInputs.cache
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.sourcelink.json
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.dll
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\refint\QuantityMeasurementAppModelLayer.dll
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.pdb
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\ref\QuantityMeasurementAppModelLayer.dll
+D:\QMA-Backend\QuantityMeasurementAppModelLayer\obj\Debug\net8.0\QuantityMeasurementAppModelLayer.csproj.AssemblyReference.cache

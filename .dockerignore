@@ -1,0 +1,15 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# Dev config
+**/*.user
+**/.vs/
+**/.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Env/secrets (use Render environment variables instead)
+**/appsettings.Development.json
